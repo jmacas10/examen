@@ -1,0 +1,51 @@
+//estudiante
+{
+  "identificacion": "0152841599",
+  "nombres":"Eduardo",
+  "apellidos":"macas",
+  "fechaNacimiento":"2025-04-24",
+  "genero":"M"
+
+}
+
+//docente
+
+{
+  "identificacion": "0152841599",
+  "nombres":"Eduardo",
+  "apellidos":"macas",
+   "celular":"0989335105"
+
+}
+
+//cursos
+
+{
+  "nombre": "Matemáticas",
+  "descipcion": "Curso básico",
+  "docente": {
+    "idDocente": 1
+  }
+}
+
+///////// matricula
+
+{
+  "fechaMatricula": "2026-03-27",
+  "estudiante": {
+    "idEstudiante": 1
+  },
+  "curso": {
+    "idCurso": 2
+  }
+}
+/////// calificacion
+
+{
+  "matricula": {
+    "idMatricula": 1
+  },
+  "deberes": "9",
+  "examen": "9"
+}
+*
